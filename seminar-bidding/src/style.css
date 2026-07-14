@@ -1,0 +1,55 @@
+:root {
+  --bg: #efeae0;
+  --surface: #f7f4ec;
+  --ink: #1c1f1b;
+  --ink-soft: #4a4a44;
+  --forest: #1e3a34;
+  --forest-dark: #14261f;
+  --brass: #a8842c;
+  --olive: #6e7c6a;
+  --border: #d8d2c2;
+  --oxblood: #7a2e2e;
+
+  --font-display: "Fraunces", serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+#app {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+input,
+select {
+  font-family: var(--font-body);
+}
